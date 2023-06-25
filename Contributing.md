@@ -1,1 +1,0 @@
-This page will hold the details about contribution
