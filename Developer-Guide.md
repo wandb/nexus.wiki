@@ -1,1 +1,5 @@
-This page will hold the development guide
+# Setting Up
+
+# Code Generation
+
+# Style Guide
