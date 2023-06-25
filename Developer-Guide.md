@@ -1,5 +1,5 @@
-# Setting Up
+## Setting Up
 
-# Code Generation
+## Code Generation
 
-# Style Guide
+## Style Guide
