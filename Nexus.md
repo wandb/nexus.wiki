@@ -45,7 +45,7 @@ WANDB_REQUIRE_NEXUS=true
 
 ## wandb-core-alpha
 
-The project will be released as `wandb-core-alpha` until the development reaches certain compatibility milestones.
+The project will be released as [wandb-core-alpha](https://pypi.org/project/wandb-core-alpha/) until the development reaches certain compatibility milestones.
 This package is expected to be abandoned once `wandb-core` is closer to release.
 
 ## wandb-core-nightly
