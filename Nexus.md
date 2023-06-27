@@ -73,3 +73,9 @@ Testing and development guidelines will be posted soon
 4. Performance and completing testing will be next
 
 There are additional projects that build on top of the nexus base which will be spun up during this development.
+
+# FAQ
+
+## Q. Why is this code in https://github.com/wandb/nexus and not in https://github.com/wandb/wandb
+
+This is temporary during the development. Once compatibility and testing milestones are achieved, the code will be incorporated with the wandb/wandb project.
