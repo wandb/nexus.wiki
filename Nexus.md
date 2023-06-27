@@ -5,6 +5,17 @@ The nexus project is a re-implementation of the wandb "internal process".   The 
 - Robust testing
 - More modular components to enable future capabilities and more rapid development
 
+# Current status
+
+The project is in developer phase.  Core functionality is missing or incomplete.  The current capability matrix is:
+
+| Component / Functionality | Basic | Compatible | Optimized |
+| -- | -- | -- | -- |
+| history logging | ✅ | | |
+| console logging | - | | |
+| artifacts | - | | |
+| file logging | ✅  | | |
+
 # How to use nexus
 
 ## Install the packages
