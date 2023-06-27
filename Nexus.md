@@ -5,6 +5,8 @@ The nexus project is a re-implementation of the wandb "internal process".   The 
 - Robust testing
 - More modular components to enable future capabilities and more rapid development
 
+Additional background and context will be in the design doc (link here)
+
 # Current status
 
 The project is in developer phase.  Core functionality is missing or incomplete.  The current capability matrix is:
@@ -64,6 +66,10 @@ Development of the project will be in github at https://github.com/orgs/wandb/pr
 # Developer Docs
 
 Testing and development guidelines will be posted soon
+
+# How to contribute
+
+Join the slack channel [#sdk-dev-nexus](https://weightsandbiases.slack.com/archives/C05E09WB79V/p1687872254480559) and let the team know what you want to add.
 
 # Timeline
 
