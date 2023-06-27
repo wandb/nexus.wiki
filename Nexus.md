@@ -53,3 +53,12 @@ Development of the project will be in github at https://github.com/orgs/wandb/pr
 # Developer Docs
 
 Testing and development guidelines will be posted soon
+
+# Timeline
+
+1. Early milestones are to get the core capabilities more compatible with the existing python implementation.
+2. Next focus is on the development and testing process
+3. Following this, attention will be on full compatibility
+4. Performance and completing testing will be next
+
+There are additional projects that build on top of the nexus base which will be spun up during this development.
