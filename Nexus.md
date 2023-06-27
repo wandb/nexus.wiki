@@ -1,6 +1,9 @@
 # Background
 
-The nexus project 
+The nexus project is a re-implementation of the wandb "internal process".   The goals are:
+- Higher performance
+- Robust testing
+- More modular components to enable future capabilities and more rapid development
 
 # How to use nexus
 
